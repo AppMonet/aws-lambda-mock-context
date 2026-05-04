@@ -31,7 +31,7 @@
 	"dependencies": {
 		"moment": "^2.10.5",
 		"pinkie-defer": "^1.0.0",
-		"uuid": "^3.0.1"
+		"uuid": "^14.0.0"
 	},
 	"devDependencies": {
 		"@types/aws-lambda": "^8.10.7",
